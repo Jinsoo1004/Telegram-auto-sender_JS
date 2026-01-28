@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (중요: API 키 보호)
+.env
+
+# Config file (중요: 개인 설정 보호)
+config.json
+
+# Session file (중요: 계정 접근 권한 보호)
+session.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude Code
+.claude/
+
+# Windows artifacts
+nul

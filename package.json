@@ -1,0 +1,29 @@
+{
+  "name": "telegram-auto-sender",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "list-chats": "ts-node src/list-chats.ts"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "auto-sender"
+  ],
+  "author": "",
+  "license": "MIT",
+  "description": "텔레그램 자동 메시지 전송 봇",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "input": "^1.0.1",
+    "telegram": "^2.26.22"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
